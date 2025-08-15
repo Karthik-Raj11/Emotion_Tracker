@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Symptom Flow - Emotion-Based Health Tracker</title>
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+  <h1>🧠 Symptom Flow</h1>
+  <div class="tracker">
+    <div class="section">
+      <label><strong>How are you feeling right now?</strong></label>
+      <div class="emoji-row" id="emojiRow">
+        <span data-level="1">😌</span>
+        <span data-level="2">😕</span>
+        <span data-level="3">😣</span>
+        <span data-level="4">😫</span>
+        <span data-level="5">😵</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <label><strong>Describe your day in one sentence:</strong></label>
+      <textarea id="diary" rows="3" placeholder="E.g., I felt dizzy during class..."></textarea>
+    </div>
+
+    <div class="section">
+      <button onclick="logSymptom()">Log Entry</button>
+    </div>
+
+    <div class="log" id="log"></div>
+    <button class="clear-btn" onclick="clearAllEntries()">🧹 Clear All Entries</button>
+  </div>
+    <script src="index.js"></script
+</body>
+</html>
